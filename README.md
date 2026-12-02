@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://gabrielmassara.com/files/img/bannerGithub2.png">
+  <img src="https://gabrielmassara.com/files/img/bannerGithub3.png">
   <br/>
 
   <a href="https://gabrielmassara.com/" target="_blank">
