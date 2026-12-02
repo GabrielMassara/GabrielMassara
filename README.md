@@ -281,6 +281,28 @@
       </a>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://gabrielmassara.com/projeto/segmentacao-grafos/" target="_blank">
+        <img src="https://gabrielmassara.com/img/segmentacao/segmentacao.png" alt="Segmentação com Grafos" width="100%" />
+      </a>
+      <p>
+        <img src="https://gabrielmassara.com/img/tech/cpp.svg" alt="C++" title="C++" height="22"/> &nbsp;
+        <img src="https://gabrielmassara.com/img/tech/opencv.svg" alt="OpenCV" title="OpenCV" height="22"/> &nbsp;
+        <img src="https://gabrielmassara.com/img/tech/grafos.svg" alt="Grafos" title="Grafos" height="22"/>
+      </p>
+      <h4>Segmentação com Grafos</h4>
+      <p>Segmentação de imagens por zonas quase planas (λ-QFZ) sobre a árvore geradora mínima: cada pixel é um vértice, com Kruskal e Union-Find feitos à mão.</p>
+      <a href="https://github.com/GabrielMassara/QFZ-AGM-Image-Segmentation" target="_blank">
+        <img alt="Repositório" src="https://img.shields.io/badge/Reposit%C3%B3rio-181717?logo=github&logoColor=white&style=for-the-badge" />
+      </a>
+      <a href="https://gabrielmassara.com/projeto/segmentacao-grafos/" target="_blank">
+        <img alt="Abrir projeto" src="https://img.shields.io/badge/Abrir%20projeto-0A66C2?style=for-the-badge" />
+      </a>
+    </td>
+    <td width="50%" valign="top">
+    </td>
+  </tr>
 </table>
 
 <br/>
